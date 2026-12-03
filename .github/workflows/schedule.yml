@@ -1,8 +1,9 @@
 name: Predict Games
 
 on:
-  schedule:
-    - cron: "13 13 * * *"
+  # disabled: bot protection on kicktipp.de login breaks the flow
+  # schedule:
+  #   - cron: "13 13 * * *"
   workflow_dispatch:
 
 permissions:
