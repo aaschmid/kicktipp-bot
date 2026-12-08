@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@playwright/browser-chromium':
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       '@types/node':
         specifier: ^26.6.11
         version: 26.6.11
@@ -535,8 +535,8 @@ packages:
   '@oxc-project/types@0.155.0':
     resolution: {integrity: sha512-SeE8JPwW1xs1tHeNycjUtUBdhorRa8o4jlvjwk49R7/Z291i+4DQa7JJIgOm/TaYQZx+QrPQbVJ/9c8dMIZN8Q==}
 
-  '@playwright/browser-chromium@1.65.1':
-    resolution: {integrity: sha512-u9ZOP1PyfSDthLrumWygWmqrnj66UIbuQEnYtKv17AuWUFaOm3EH1hcLGJfQUITbfaW223iWoFZO94jLe+zANw==}
+  '@playwright/browser-chromium@1.65.2':
+    resolution: {integrity: sha512-hjXG+eNe/bzLTNoxjQazq41AmtI/IpNh4sOmaKSQToXgwSL7xT+rZjaKXYaKIVc4FMnMrk1yJOhHs8IFVeLB6w==}
     engines: {node: '>=20'}
 
   '@rolldown/binding-android-arm-eabi@1.2.15':
@@ -1397,11 +1397,6 @@ packages:
     resolution: {integrity: sha512-C3FsVNH1udSEX48gGX1xfvwTWfsYWj5U+8/uK15BGzIGrKoUpghX8hWZwa/OFnakBiiVNmBvemTJR5mcy7iPcg==}
     engines: {node: '>=4'}
 
-  playwright-core@1.65.1:
-    resolution: {integrity: sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw==}
-    engines: {node: '>=20'}
-    hasBin: true
-
   playwright-core@1.65.2:
     resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
     engines: {node: '>=20'}
@@ -1992,9 +1987,9 @@ snapshots:
 
   '@oxc-project/types@0.155.0': {}
 
-  '@playwright/browser-chromium@1.65.1':
+  '@playwright/browser-chromium@1.65.2':
     dependencies:
-      playwright-core: 1.65.1
+      playwright-core: 1.65.2
 
   '@rolldown/binding-android-arm-eabi@1.2.15':
     optional: true
@@ -2794,8 +2789,6 @@ snapshots:
   pidtree@0.3.1: {}
 
   pify@3.0.0: {}
-
-  playwright-core@1.65.1: {}
 
   playwright-core@1.65.2: {}
 
