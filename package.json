@@ -30,7 +30,7 @@
     "@playwright/browser-chromium": "^1.65.1",
     "@types/node": "^26.6.11",
     "dotenv": "^18.0.10",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "ts-node": "^10.9.2",
     "tsx": "^4.23.15",
     "typescript": "7.0.2"
